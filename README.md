@@ -20,3 +20,4 @@ I'm a Ph.D. researcher at the **University of Florida** (M.E. Rinker, Sr. School
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Chao%20Xie-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=BDskRiQAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chao%20Xie-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/chao-xie-7b35ab255/)
 [![YouTube](https://img.shields.io/badge/YouTube-Frank%20Xie-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@frankxie985)
+[![Instagram](https://img.shields.io/badge/Instagram-xiechao2828-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/xiechao2828/)
